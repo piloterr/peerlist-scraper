@@ -15,8 +15,8 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Peerlist Launch API](#peerlist-launch-api) | `/v2/peerlist/launch` | 1 | Fetch one Peerlist project from its URL, handle/project/slug, or a slug listed in the current Launchpad week. |
-| [Peerlist Search API](#peerlist-search-api) | `/v2/peerlist/search` | 1 | List Peerlist Launchpad projects from a week URL, a category URL, or a keyword that filters the current week. |
+| [Peerlist Launch API](#peerlist-launch-api) | `/v2/peerlist/launch` | 100 | Fetch one Peerlist project from its URL, handle/project/slug, or a slug listed in the current Launchpad week. |
+| [Peerlist Search API](#peerlist-search-api) | `/v2/peerlist/search` | 100 | List Peerlist Launchpad projects from a week URL, a category URL, or a keyword that filters the current week. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one Peerlist project from its URL, handle/project/slug, or a slug listed in the current Launchpad week.
 
-`GET | POST https://api.piloterr.com/v2/peerlist/launch` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/peerlist/launch` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -213,7 +213,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Peerlist Launchpad projects from a week URL, a category URL, or a keyword that filters the current week.
 
-`GET | POST https://api.piloterr.com/v2/peerlist/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/peerlist/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -414,7 +414,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/peerlist/launch` **1**, `/v2/peerlist/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/peerlist/launch` **100**, `/v2/peerlist/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Peerlist API return?
 
